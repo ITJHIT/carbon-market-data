@@ -1,4 +1,4 @@
-# Carbon Market Weekly — 2026-11-23
+# Carbon Market Weekly — 2026-11-30
 
 탄소배출권 시장 주간 브리핑 (EU ETS / 글로벌 / 캘리포니아 CCA 프록시).
 
@@ -8,15 +8,15 @@
 
 | ticker | last | ret_1w_% | ret_1m_% | vol_20d_ann_% | trend_vs_MA50 | signal |
 | --- | --- | --- | --- | --- | --- | --- |
-| GRN | 32.52 | -7.31 | -6.07 | 27.8 | DOWN | SHORT/AVOID |
-| KRBN | 33.24 | -3.62 | -2.58 | 22.0 | DOWN | SHORT/AVOID |
+| KCCA | 17.29 | -0.41 | 1.95 | 8.8 | UP | LONG |
+| KRBN | 33.02 | 1.13 | -5.55 | 22.5 | DOWN | SHORT/AVOID |
 
 ## Cross-market — EU vs California (relative value)
 
 - (KEUA/KCCA 데이터 부족)
 
 ## This week (draft)
-- KRBN(글로벌/EU 배출권): SHORT/AVOID — 추세 DOWN, 1개월 -2.58%
+- KRBN(글로벌/EU 배출권): SHORT/AVOID — 추세 DOWN, 1개월 -5.55%
 - (여기에 뉴스/정책 코멘트 2~3줄: EU ETS 정책, MSR, 경매 결과, K-ETS 동향 등)
 
 > Signal 규칙: 50일 이동평균 추세 + 1개월 모멘텀 동조 시 LONG/AVOID, 불일치 시 NEUTRAL.
